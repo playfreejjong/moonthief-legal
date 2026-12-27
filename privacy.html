@@ -13,13 +13,24 @@
 </style>
 <main>
 <h1>달도둑<br>개인정보처리방침</h1>
-<p class="meta">최종 업데이트: 2026년 12월 24일<br>개발자: PlayFreeJjong · 패키지: com.freejjong.moonthief</p>
+<p class="meta">최종 업데이트: 2026년 12월 27일 · 0.2.0<br>개발자: PlayFreeJjong · 패키지: com.freejjong.moonthief</p>
 
-<p>이 방침은 PlayFreeJjong이 제공하는 안드로이드 카드 게임 「달도둑」(Google Play 등록명: 달도둑: 덱빌딩 카드 로그라이크)의 개인정보 처리 방식을 설명합니다. 게임은 무료로 시작할 수 있으며, 선택적으로 전체 콘텐츠를 한 번에 여는 비소모성 인앱 상품(「모두 열기」) 1종을 구매할 수 있습니다.</p>
+<p>이 방침은 PlayFreeJjong이 제공하는 안드로이드 카드 게임 「달도둑」(Google Play 등록명: 달도둑: 덱빌딩 카드 로그라이크)의 개인정보 처리 방식을 설명합니다. 게임은 무료로 시작할 수 있으며, 선택적으로 비소모성 인앱 상품 「본편 모두 열기」를 구매할 수 있습니다.</p>
 
 <h2>1. 앱에서 수집하는 정보</h2>
-<p>달도둑은 이용자의 이름, 연락처, 위치, 계정 정보를 묻거나 모으지 않습니다. 별도 회원 가입이나 로그인 기능이 없으며, 광고도 포함하지 않습니다.</p>
-<p>진행 기록, 도감, 은신처 물건, 난이도 기록, 오늘의 판 기록, 설정값 및 상품 보유 상태는 이용자의 기기에만 저장되며 개발자 서버로 전송되지 않습니다. Unity Analytics, Unity Engine Diagnostics 및 Crash Reporting은 비활성화되어 있습니다.</p>
+<p>달도둑은 이용자의 이름, 연락처, 계정 정보를 묻거나 모으지 않으며 위치 권한도 쓰지 않습니다. 별도 회원 가입이나 로그인 기능이 없습니다.</p>
+<p>진행 기록, 도감, 은신처 물건, 꾸미기, 의뢰 기록, 설정값 및 상품 보유 상태는 이용자의 기기에 저장됩니다. Unity Analytics, Unity Engine Diagnostics 및 Crash Reporting은 비활성화되어 있습니다.</p>
+
+<h3 id="play-records">플레이 기록 (선택, 동의한 이용자만)</h3>
+<p>앱을 처음 켤 때 플레이 기록을 보낼지 묻습니다. 「보낸다」를 고른 경우에만 아래 정보를 개발자가 운영하는 서버로 암호화(HTTPS)해 보냅니다. 보내지 않아도 게임은 똑같습니다.</p>
+<ul>
+<li><strong>항목:</strong> 들어간 방과 이기고 진 결과, 쓴 기능, 처음 안내를 어디까지 보았는지, 상품을 보고 구매를 시작·취소·완료·복원한 기록과 실패 여부(상품과 진입 화면), 켜 둔 시간, 앱 버전 번호, 무작위로 만든 이름표</li>
+<li><strong>접속 정보:</strong> 기록을 보낼 때 접속 IP 주소가 서버에 전달되고, 보안과 장애 확인을 위한 접속 기록에 남을 수 있습니다. 플레이 기록과 묶어 이용자를 알아보는 데 쓰지 않습니다. 접속 기록은 매주 교체하며 보통 90일 안에 자동으로 지워집니다.</li>
+<li><strong>보내지 않는 것:</strong> 이름, 이메일, 광고 식별자, 기기 식별자, 주문번호, 영수증, 결제 금액</li>
+<li><strong>목적:</strong> 게임의 난이도와 화면을 고치는 데 씁니다. 광고에 쓰거나 다른 회사에 주지 않습니다.</li>
+<li><strong>보관:</strong> 플레이 기록은 30일, 무작위 이름표(서버에는 해시로 저장)와 동의 정보는 마지막 이용 뒤 90일 보관합니다. 백업본은 최대 90일 안에 삭제합니다.</li>
+<li><strong>철회:</strong> 설정의 「플레이 기록 보내기」를 끄면 즉시 멈추고, 서버에 삭제를 요청합니다. 오프라인이라면 게임을 켜고 연결이 되면 다시 요청합니다. 같은 이름표가 다시 등록되는 것을 막기 위해 이름표의 해시만 90일 보관합니다. 마지막 이용 뒤 90일이 지나 자동으로 지운 경우에도, 같은 이유로 이름표의 해시만 90일 더 보관합니다.</li>
+</ul>
 
 <h2>2. 인앱 결제 및 구매 복원</h2>
 <p>결제는 Google Play가 맡고, 게임은 카드 번호 등 결제 수단 정보를 받지 않습니다. 앱을 켜거나 상점 화면을 열 때 Google Play 결제 서비스(Google Play Billing)를 통해 상품 가격·구매 가능 여부와 해당 Google 계정의 상품 보유 여부만 확인합니다. 구매가 완료되거나 재설치 후 「구매 복원」을 누르면 보유 상태를 이 기기에 저장합니다.</p>
@@ -31,11 +42,12 @@
 <p>이용자가 개발자 이메일로 직접 문의를 보내는 경우, 답변을 위해 발신 이메일 주소와 문의 내용을 확인합니다. 문의는 선택 사항이며 게임 이용에 필요하지 않습니다. 문의 자료는 답변 처리에만 사용하고, 목적을 달성해 더 이상 필요하지 않으면 삭제합니다. 법령상 보관이 필요한 경우에는 해당 기간 동안만 보관합니다.</p>
 
 <h2 id="deletion">5. 데이터 삭제 방법</h2>
-<p><strong>기기 내 자료:</strong> Android 설정 → 앱 → 달도둑 → 저장공간 → 데이터 삭제, 또는 앱 제거를 통해 이 기기에 저장된 모든 게임 진행 기록을 즉시 삭제할 수 있습니다. 게임 진행 자료는 개발자 서버에 보관하지 않습니다.</p>
+<p><strong>기기 내 자료:</strong> Android 설정 → 앱 → 달도둑 → 저장공간 → 데이터 삭제, 또는 앱 제거를 통해 이 기기에 저장된 모든 게임 진행 기록을 즉시 삭제할 수 있습니다. </p>
+<p><strong>보낸 플레이 기록:</strong> 설정에서 「플레이 기록 보내기」를 끄면 서버가 삭제 요청을 받는 대로 기록과 동의 정보를 지우고, 이름표의 해시만 재등록 방지를 위해 90일 보관합니다. 앱을 먼저 지운 경우에는 플레이 기록은 30일, 이름표와 동의 정보는 마지막 이용 뒤 90일이 지나면 자동으로 삭제됩니다. 이때도 같은 이름표가 다시 등록되는 것을 막기 위해 이름표의 해시만 90일 더 보관합니다. 백업본은 최대 90일 안에 삭제됩니다.</p>
 <p><strong>이메일 문의 자료:</strong> <a href="mailto:playfreejjong@gmail.com?subject=MoonThief%20data%20deletion">playfreejjong@gmail.com</a>으로 「달도둑 데이터 삭제 요청」을 보내 주시면 보관 중인 문의 내역을 삭제합니다.</p>
 
 <h2>6. 변경 안내</h2>
-<p>광고, 계정, 클라우드 저장, 분석 등 개인정보 처리 방식이 달라지는 기능을 추가하는 경우, 적용 전에 이 방침과 앱 내 안내를 먼저 갱신합니다.</p>
+<p>계정, 클라우드 저장 등 개인정보 처리 방식이 달라지는 기능을 추가하는 경우, 적용 전에 이 방침과 앱 내 안내를 먼저 갱신합니다.</p>
 
 <h2>7. 개인정보 문의처</h2>
 <p>개발자: PlayFreeJjong<br>이메일: <a href="mailto:playfreejjong@gmail.com">playfreejjong@gmail.com</a></p>
@@ -44,11 +56,11 @@
 
 <section lang="en">
 <h2>Privacy Policy Summary (English)</h2>
-<p>This policy applies to the Android card game <strong>MoonThief (달도둑)</strong>, package <code>com.freejjong.moonthief</code>, published by PlayFreeJjong. The game does not require an account, does not show ads, and does not ask for or collect your name, contact details, or location.</p>
-<p>Game progress, codex records, hideout trophies, settings, and unlock status are stored only on your device and are not sent to developer servers. Unity Analytics, Engine Diagnostics, and Crash Reporting are disabled.</p>
-<p>Optional in-app purchase (a single non-consumable full unlock, <code>moonthief.full</code>) is processed by Google Play Billing. The app only checks product pricing and purchase ownership to unlock or restore full access, and never receives your payment card details. Google Play and Unity platform services may handle technical device or diagnostic information under their own privacy policies.</p>
+<p>This policy applies to the Android card game <strong>MoonThief (달도둑)</strong>, package <code>com.freejjong.moonthief</code>, published by PlayFreeJjong. The game does not require an account and does not ask for your name or contact details, and does not use the location permission.</p>
+<p>Game progress, settings, cosmetics, and unlock status are stored on your device. <strong>Play records are sent only if you agree</strong> when the app first starts: rooms entered and results, features used, tutorial steps, store interactions including attempts, cancellations, failures, purchases and restores (offer and entry point), active time, app version, and a random label. They are sent over HTTPS to the developer's server, and used only to improve the game. Your IP address reaches the server when records are sent and may remain in access logs. Access logs are rotated weekly and are normally deleted automatically within 90 days. Play records are kept for 30 days. The random label (stored as a hash) and consent information are kept for 90 days after last use. Turning the option off in Settings stops collection. The server deletes the records and consent information on receipt of the request. If offline, reopen the game with a connection to retry. Only the hash of the label is kept for 90 days to prevent re-registration. When records are deleted automatically after 90 days without use, only the hash of the label is kept for a further 90 days for the same reason. Backups are deleted within 90 days.</p>
+<p>The optional non-consumable purchase (<code>moonthief.full</code>) is processed by Google Play Billing. The app checks only product pricing and ownership and never receives your payment card details.</p>
 <p><strong>Data deletion:</strong> Uninstall the app or clear app storage in Android settings to delete all local game data immediately. If you contacted us by email, write to <a href="mailto:playfreejjong@gmail.com?subject=MoonThief%20data%20deletion">playfreejjong@gmail.com</a> to request deletion of your inquiry emails.</p>
-<p>Last updated: December 24, 2026.</p>
+<p>Last updated: December 27, 2026 (0.2.0).</p>
 </section>
 </main>
 </html>
